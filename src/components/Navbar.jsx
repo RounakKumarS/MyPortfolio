@@ -14,7 +14,7 @@ export const Navbar = ({menuOpen, setMenuOpen}) => {
                     {" "}Built By <span className="text-blue-500">Rounak</span>{""}
                 </a>
 
-                <div className="w-7 h-5 relative cursor-pointer z-40 md:hidden" onClick={()=>setMenuOpen((prev)=>!prev)}>
+                <div className="w-25 h-10 flex items-center justify-center text-3xl text-white cursor-pointer z-50 md:hidden p-1" onClick={()=>setMenuOpen((prev)=>!prev)}>
                     &#9776;
                 </div>
 
